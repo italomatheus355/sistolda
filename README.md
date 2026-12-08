@@ -1,121 +1,76 @@
-SISTOLDA
+# SISTOLDA — Sistema Integrado de Controle Operacional
 
-Sistema Integrado de Controle Operacional
+Aplicação web desenvolvida para organizar e digitalizar processos administrativos e operacionais, substituindo controles manuais por fluxos centralizados, registros estruturados e histórico de movimentações.
 
-O SISTOLDA é um sistema web desenvolvido para modernizar e automatizar o controle operacional do Esquadrão HU-41 da Marinha do Brasil.
+> Projeto de portfólio para demonstrar análise de processos, desenvolvimento Full Stack, integração entre interface e API e persistência de dados.
 
-O projeto foi criado para substituir processos manuais, proporcionando maior segurança, rastreabilidade, rapidez e organização no gerenciamento das operações diárias.
+## Problema e proposta
 
-⸻
+Processos controlados manualmente podem dificultar a consulta de informações, a padronização das rotinas e o acompanhamento das movimentações. O SISTOLDA propõe reunir esses controles em uma aplicação web com módulos específicos e uma interface única.
 
-Objetivo
+## Funcionalidades
 
-Desenvolver uma plataforma integrada para gerenciamento operacional, permitindo o controle de recursos, usuários e movimentações em tempo real por meio de uma interface web moderna e intuitiva.
+- Controle de chaves, com registro de retirada, devolução e histórico.
+- Gerenciamento de viaturas.
+- Registro e acompanhamento de visitantes.
+- Controle de materiais.
+- Gerenciamento de usuários e permissões.
+- Histórico de movimentações e registros de auditoria.
+- Painel de acompanhamento operacional.
+- Fluxos de autenticação e confirmação de operações.
 
-⸻
+## Tecnologias
 
-Funcionalidades
+| Camada | Tecnologias |
+|---|---|
+| Front-end | React, TypeScript, Vite |
+| Interface | Tailwind CSS, componentes Radix UI |
+| Estado e dados | TanStack Query |
+| Back-end | Node.js, Express |
+| Banco de dados | SQLite com better-sqlite3 |
+| Autenticação | JWT e bcryptjs |
+| Ferramentas | Git, GitHub, npm |
 
-* Controle de Chaves
-* Controle de Viaturas
-* Controle de Visitantes
-* Controle de Materiais
-* Gerenciamento de Usuários
-* Controle de Permissões
-* Histórico Completo das Movimentações
-* Dashboard em Tempo Real
-* Registro de Auditoria
-* Interface Responsiva
-* Atualização em Tempo Real
-* Integração com Biometria
+## Arquitetura resumida
 
-⸻
+```text
+Interface web (React + TypeScript)
+              |
+              v
+        API HTTP (Express)
+              |
+              v
+       Regras de negócio
+              |
+              v
+        Banco SQLite
+```
 
-Tecnologias Utilizadas
+A separação entre interface, API e persistência facilita a manutenção e permite evoluir os módulos de forma organizada.
 
-Front-end
+## Competências demonstradas
 
-* React
-* TypeScript
-* Vite
-* Tailwind CSS
+- Construção de interfaces com React e TypeScript.
+- Integração entre front-end e back-end.
+- Criação e consumo de endpoints HTTP.
+- Modelagem e persistência de dados relacionais.
+- Implementação de autenticação e controle de permissões.
+- Organização de regras de negócio e fluxos operacionais.
+- Desenvolvimento orientado a necessidades reais.
 
-Back-end
+## Segurança e privacidade
 
-* Node.js
-* Express.js
+Este repositório deve conter apenas código e documentação apropriados para divulgação pública. Não publique credenciais, tokens, arquivos `.env`, bancos de dados reais, registros operacionais, dados pessoais, identificadores individuais ou configurações internas.
 
-Banco de Dados
+Para demonstrações, utilize exclusivamente dados fictícios e ambientes isolados.
 
-* SQLite
+## Evolução
 
-Infraestrutura
+O projeto pode evoluir com melhorias de cobertura de testes, documentação da API, validação de entradas, observabilidade, relatórios e aprimoramentos de acessibilidade e experiência do usuário.
 
-* Windows 11 Pro
-* Servidor Local
-* Rede Interna (Intranet)
+## Autor
 
-⸻
+**Italo Matheus**  
+Desenvolvimento de Software · Análise e Desenvolvimento de Sistemas (em andamento)
 
-Arquitetura
-
-React
-      │
-      ▼
-Node.js + Express
-      │
-      ▼
-SQLite
-      │
-      ▼
-Servidor Local
-      │
-      ▼
-Estações da Rede Interna
-
-⸻
-
-Principais Benefícios
-
-* Redução de processos manuais
-* Controle centralizado
-* Registro completo de auditoria
-* Maior segurança operacional
-* Melhor rastreabilidade
-* Interface intuitiva
-* Facilidade de utilização
-* Atualização em tempo real
-
-⸻
-
-Evolução do Projeto
-
-O SISTOLDA encontra-se em constante evolução.
-
-Novas funcionalidades vêm sendo implementadas continuamente com base em testes realizados em ambiente operacional real, buscando aumentar a eficiência, segurança e confiabilidade do sistema.
-
-Entre as melhorias previstas estão:
-
-* Relatórios avançados
-* Dashboards estatísticos
-* Melhorias na autenticação
-* Otimizações de desempenho
-* Novos módulos operacionais
-
-⸻
-
-Projeto Acadêmico e Profissional
-
-Além de atender uma necessidade operacional real, o SISTOLDA representa um projeto completo de desenvolvimento Full Stack, envolvendo análise de requisitos, modelagem de banco de dados, desenvolvimento web, integração entre front-end e back-end, autenticação, controle de acesso, infraestrutura de servidor e implantação em ambiente local.
-
-⸻
-
-Desenvolvedor
-
-Italo Matheus
-
-Tecnólogo em Análise e Desenvolvimento de Sistemas
-
-Desenvolvedor Full Stack
-
-Belém - PA
+[GitHub](https://github.com/italomatheus355)
